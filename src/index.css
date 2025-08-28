@@ -11,3 +11,31 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.calendar-day:hover {
+    background-color: #f3f4f6;
+    cursor: pointer;
+}
+.calendar-day.has-event {
+    background-color: #e0f2fe;
+    border: 2px solid #0284c7;
+}
+.calendar-day.has-event:hover {
+    background-color: #bae6fd;
+}
+.calendar-day.today {
+    background-color: #ffedd5;
+    border: 2px solid #f97316;
+}
+.event-indicator {
+    width: 6px;
+    height: 6px;
+    background-color: #ef4444;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 2px;
+}
